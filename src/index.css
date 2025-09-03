@@ -4,3 +4,15 @@
   --font-roboto: Roboto, sans-serif;
   --font-nunito: Nunito, sans-serif;
 }
+
+.custom-scroll::-webkit-scrollbar {
+  @apply w-2; /* width of scrollbar */
+}
+
+.custom-scroll::-webkit-scrollbar-thumb {
+  @apply bg-gray-200 rounded-full;
+}
+
+.custom-scroll::-webkit-scrollbar-track {
+  @apply bg-gray-100;
+}
